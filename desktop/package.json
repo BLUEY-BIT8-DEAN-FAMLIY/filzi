@@ -1,0 +1,46 @@
+{
+  "name": "filzi-desktop",
+  "productName": "FILZI",
+  "version": "1.0.0",
+  "description": "FILZI — הדרייב שלך + העברת קבצים",
+  "author": "FILZI",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "app.filzi.desktop",
+    "productName": "FILZI",
+    "icon": "build/icon.png",
+    "directories": {
+      "output": "dist-app"
+    },
+    "win": {
+      "target": "nsis",
+      "artifactName": "FILZI-Setup.${ext}"
+    },
+    "nsis": {
+      "oneClick": true,
+      "deleteAppDataOnUninstall": true
+    },
+    "mac": {
+      "target": {
+        "target": "dmg",
+        "arch": "universal"
+      },
+      "artifactName": "FILZI.${ext}",
+      "identity": null
+    },
+    "linux": {
+      "target": ["AppImage", "deb"],
+      "artifactName": "FILZI.${ext}",
+      "category": "Utility",
+      "maintainer": "filzi@example.com"
+    }
+  }
+}

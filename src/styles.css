@@ -236,6 +236,28 @@ a {
   background: var(--bg);
 }
 
+.download-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.download-links a {
+  color: var(--primary);
+  text-decoration: none;
+  padding: 4px 8px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.download-links a:hover {
+  background: var(--bg);
+}
+
 .divider {
   display: flex;
   align-items: center;

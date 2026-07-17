@@ -2,6 +2,8 @@ import { useState, type FormEvent } from 'react'
 import { useAuth } from '../context/AuthContext'
 import InstallButton from '../components/InstallButton'
 
+const DL = 'https://github.com/BLUEY-BIT8-DEAN-FAMLIY/filzi/releases/latest/download/'
+
 export default function Login() {
   const { signInWithGoogle, signInWithEmail, signUpWithEmail, signInWithMagicLink } = useAuth()
   const [mode, setMode] = useState<'login' | 'signup'>('login')
@@ -103,6 +105,14 @@ export default function Login() {
         </button>
 
         <InstallButton />
+
+        <div className="download-links">
+          <span>הורדת האפליקציה:</span>
+          <a href={DL + 'FILZI-Setup.exe'}>🪟 Windows</a>
+          <a href={DL + 'FILZI.dmg'}>🍎 Mac</a>
+          <a href={DL + 'FILZI.AppImage'}>🐧 Linux</a>
+          <a href={DL + 'FILZI.apk'}>🤖 Android</a>
+        </div>
       </div>
     </div>
   )
