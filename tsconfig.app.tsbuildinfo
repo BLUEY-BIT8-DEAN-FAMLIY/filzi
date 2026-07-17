@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/layout.tsx","./src/components/setupnotice.tsx","./src/context/authcontext.tsx","./src/lib/format.ts","./src/lib/supabase.ts","./src/pages/drive.tsx","./src/pages/login.tsx","./src/pages/sharepage.tsx","./src/pages/transfer.tsx"],"version":"5.9.3"}
