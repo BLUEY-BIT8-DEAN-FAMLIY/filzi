@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "description": "FILZI — הדרייב שלך + העברת קבצים",
   "author": "FILZI",
+  "homepage": "https://bluey-bit8-dean-famliy.github.io/filzi/",
   "main": "main.js",
   "scripts": {
     "start": "electron .",
