@@ -59,7 +59,7 @@ export default function SharePage() {
     <div className="share-page">
       <div className="share-card">
         <div className="login-logo">
-          <img src="/filzi.svg" alt="FILZI" width={56} height={56} />
+          <img src={import.meta.env.BASE_URL + 'filzi.svg'} alt="FILZI" width={56} height={56} />
           <h1>FILZI</h1>
         </div>
 

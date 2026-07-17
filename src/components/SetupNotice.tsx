@@ -3,7 +3,7 @@ export default function SetupNotice() {
     <div className="login-page">
       <div className="login-card setup-notice">
         <div className="login-logo">
-          <img src="/filzi.svg" alt="FILZI" width={64} height={64} />
+          <img src={import.meta.env.BASE_URL + 'filzi.svg'} alt="FILZI" width={64} height={64} />
           <h1>FILZI</h1>
           <p>כמעט מוכן! נשאר רק לחבר את Supabase</p>
         </div>

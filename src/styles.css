@@ -218,6 +218,24 @@ a {
   box-shadow: 0 2px 12px rgba(30, 30, 46, 0.12);
 }
 
+.btn-install {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px;
+  border: 1px dashed var(--primary);
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.btn-install:hover {
+  background: var(--bg);
+}
+
 .divider {
   display: flex;
   align-items: center;

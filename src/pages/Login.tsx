@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react'
 import { useAuth } from '../context/AuthContext'
+import InstallButton from '../components/InstallButton'
 
 export default function Login() {
   const { signInWithGoogle, signInWithEmail, signUpWithEmail, signInWithMagicLink } = useAuth()
@@ -28,7 +29,7 @@ export default function Login() {
     <div className="login-page">
       <div className="login-card">
         <div className="login-logo">
-          <img src="/filzi.svg" alt="FILZI" width={64} height={64} />
+          <img src={import.meta.env.BASE_URL + 'filzi.svg'} alt="FILZI" width={64} height={64} />
           <h1>FILZI</h1>
           <p>הדרייב שלך + העברת קבצים גדולים בקליק</p>
         </div>
@@ -100,6 +101,8 @@ export default function Login() {
         >
           {mode === 'login' ? 'אין לך חשבון? הרשמה' : 'יש לך חשבון? התחברות'}
         </button>
+
+        <InstallButton />
       </div>
     </div>
   )
